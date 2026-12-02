@@ -1,12 +1,20 @@
 {
-  "version": "2026.9.30",
-  "download_url": "https://github.com/grungenut/uc-pacs-releases/releases/download/v2026.9.30/UC_PACS_2026.9.30_Setup.exe",
-  "checksum": "sha256:897f1b911915937a759e4f233c37ebd769cb16948837ed2d933b4d672f007ce3",
-  "release_notes": "- Settings has a new Help tab with a Quick Start Guide, the full User Manual, the License Agreement and the Privacy Policy.\n- Opening a study in the Stone Web Viewer no longer asks for a username and password.\n- Workstations feel faster: search keeps up with your typing, and notes open and save without locking up the window.\n- Signing out closes UC PACS's open windows, and error messages now say plainly what went wrong.\n- Importing is smarter: dragged-in files ask which patient they belong to, CBCT scans pick up the account number from the scanner's folder name, and Extract Impressions works across pages again.\n- Updating, and setting up a new server, are more reliable.",
+  "version": "2026.12.2a",
+  "download_url": "https://github.com/grungenut/uc-pacs-releases/releases/download/v2026.12.2a/UC_PACS_2026.12.2a_Setup.exe",
+  "checksum": "sha256:96fd14e8bc399249f78d2d029134215083838f065207b3df0d35997694f317b5",
+  "release_notes": "- Sonus Viewer opens studies straight from the image server, keeps each doctor's viewer settings and marks, and its \"Mark as read\" button updates the study list.\n- \"Direct stream\" in viewer settings now works with any viewer that supports it, not only Weasis.\n- You can add more image folders and mark each as X-rays, CBCT scans, or both. The CBCT scanner can also send scans straight to UC PACS.\n- Fixed: exporting a study after a patient was moved or merged, same-day CBCT scans being skipped, and automatic sign-out closing the program instead of returning to the login screen.\n- Date boxes add the slashes for you, and the study list no longer draws a box around the cell you click.",
   "required": false,
   "stable": true,
   "schema": "1.0",
   "history": [
+    {
+      "version": "2026.9.30",
+      "download_url": "https://github.com/grungenut/uc-pacs-releases/releases/download/v2026.9.30/UC_PACS_2026.9.30_Setup.exe",
+      "checksum": "sha256:897f1b911915937a759e4f233c37ebd769cb16948837ed2d933b4d672f007ce3",
+      "release_notes": "- Settings has a new Help tab with a Quick Start Guide, the full User Manual, the License Agreement and the Privacy Policy.\n- Opening a study in the Stone Web Viewer no longer asks for a username and password.\n- Workstations feel faster: search keeps up with your typing, and notes open and save without locking up the window.\n- Signing out closes UC PACS's open windows, and error messages now say plainly what went wrong.\n- Importing is smarter: dragged-in files ask which patient they belong to, CBCT scans pick up the account number from the scanner's folder name, and Extract Impressions works across pages again.\n- Updating, and setting up a new server, are more reliable.",
+      "stable": true,
+      "schema": "1.0"
+    },
     {
       "version": "2026.9.23c",
       "download_url": "https://github.com/grungenut/uc-pacs-releases/releases/download/v2026.9.23c/UC_PACS_2026.9.23c_Setup.exe",
