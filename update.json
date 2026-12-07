@@ -65,11 +65,12 @@
     }
   ],
   "beta": {
-    "version": "2026.12.2c",
-    "download_url": "https://github.com/grungenut/uc-pacs-releases/releases/download/v2026.12.2c/UC_PACS_2026.12.2c_Setup.exe",
-    "checksum": "sha256:8809e46c2b7840eb608a862aba24d18ed22ce8206f8e7ffc8bd986f14a8707a8",
-    "release_notes": "Beta release for testing.\n- If an X-ray is edited in Opal, UC PACS now notices it after a Full Sync and asks whether to update it. Update keeps the latest version; Ignore leaves it as it is.\n- Admins choose Stable or Beta updates in Settings > Updates. Beta clinics get new versions first to help test them.\n- A small \"Beta\" tag shows next to the version number while you are running a test version. It goes away on its own once the version is made official.",
+    "version": "2026.12.7",
+    "download_url": "https://github.com/grungenut/uc-pacs-releases/releases/download/v2026.12.7/UC_PACS_2026.12.7_Setup.exe",
+    "checksum": "sha256:a165172c2b36cb8d9821ceb88192f98301f4569fd72e339edcdedf1d561143bc",
+    "release_notes": "Beta release for testing.\n- Guided tours for administrators, doctors and staff. Click the ? button at the top right to take one.\n- Your clinic's name now comes from your UC PACS license, and the sign-in screen shows it.\n- With Download My Studies on, your new studies now download after every Refresh, not only when UC PACS opens.\n- Safer: updates are checked before they install, the image server has its own password, patient details stay out of log files, and a user you remove is signed out.\n- A capture box beside RadiAnt turns the CBCT views you capture into one study for Sonus Viewer.",
     "stable": false,
     "schema": "1.0"
-  }
+  },
+  "sig": "Q5cK_Xf1BC49ox2574J2xgXxHxXXaAe240HnYTiGwY5ltocWCySgMRvpH_7eZGLPrOopaIJ9oqw_1hqslPZrAw"
 }
