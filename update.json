@@ -1,12 +1,20 @@
 {
-  "version": "2026.12.2b",
-  "download_url": "https://github.com/grungenut/uc-pacs-releases/releases/download/v2026.12.2b/UC_PACS_2026.12.2b_Setup.exe",
-  "checksum": "sha256:a07585d1a69491a09940c88365a3f32bddb117cce1d94e65c60086c1d80b5974",
-  "release_notes": "Gets Sonus Viewer ready for its license check: UC PACS now hands Sonus a signed pass showing this clinic is licensed.\nThe pass refreshes with the normal license check; workstations get it from the server computer.\nIf Sonus can't confirm the license, the Activity Log explains what to do.",
+  "version": "2026.12.2c",
+  "download_url": "https://github.com/grungenut/uc-pacs-releases/releases/download/v2026.12.2c/UC_PACS_2026.12.2c_Setup.exe",
+  "checksum": "sha256:8809e46c2b7840eb608a862aba24d18ed22ce8206f8e7ffc8bd986f14a8707a8",
+  "release_notes": "- If an X-ray is edited in Opal, UC PACS now notices it after a Full Sync and asks whether to update it. Update keeps the latest version; Ignore leaves it as it is.\n- Admins choose Stable or Beta updates in Settings > Updates. Beta clinics get new versions first to help test them.\n- A small \"Beta\" tag shows next to the version number while you are running a test version. It goes away on its own once the version is made official.",
   "required": false,
   "stable": true,
   "schema": "1.0",
   "history": [
+    {
+      "version": "2026.12.2b",
+      "download_url": "https://github.com/grungenut/uc-pacs-releases/releases/download/v2026.12.2b/UC_PACS_2026.12.2b_Setup.exe",
+      "checksum": "sha256:a07585d1a69491a09940c88365a3f32bddb117cce1d94e65c60086c1d80b5974",
+      "release_notes": "Gets Sonus Viewer ready for its license check: UC PACS now hands Sonus a signed pass showing this clinic is licensed.\nThe pass refreshes with the normal license check; workstations get it from the server computer.\nIf Sonus can't confirm the license, the Activity Log explains what to do.",
+      "stable": true,
+      "schema": "1.0"
+    },
     {
       "version": "2026.12.2a",
       "download_url": "https://github.com/grungenut/uc-pacs-releases/releases/download/v2026.12.2a/UC_PACS_2026.12.2a_Setup.exe",
@@ -72,5 +80,5 @@
     "stable": false,
     "schema": "1.0"
   },
-  "sig": "Q5cK_Xf1BC49ox2574J2xgXxHxXXaAe240HnYTiGwY5ltocWCySgMRvpH_7eZGLPrOopaIJ9oqw_1hqslPZrAw"
+  "sig": "11cQeqIoi3e-x54KL5ma2HXEt4eOIHxmQKhOLGaBEI2pbctMXbUuFrImK__bzgUAG9QdUacMBbayF_Hu7JjQAg"
 }
