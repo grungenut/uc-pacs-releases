@@ -73,12 +73,12 @@
     }
   ],
   "beta": {
-    "version": "2026.12.7",
-    "download_url": "https://github.com/grungenut/uc-pacs-releases/releases/download/v2026.12.7/UC_PACS_2026.12.7_Setup.exe",
-    "checksum": "sha256:a165172c2b36cb8d9821ceb88192f98301f4569fd72e339edcdedf1d561143bc",
-    "release_notes": "Beta release for testing.\n- Guided tours for administrators, doctors and staff. Click the ? button at the top right to take one.\n- Your clinic's name now comes from your UC PACS license, and the sign-in screen shows it.\n- With Download My Studies on, your new studies now download after every Refresh, not only when UC PACS opens.\n- Safer: updates are checked before they install, the image server has its own password, patient details stay out of log files, and a user you remove is signed out.\n- A capture box beside RadiAnt turns the CBCT views you capture into one study for Sonus Viewer.",
+    "version": "2026.12.8",
+    "download_url": "https://github.com/grungenut/uc-pacs-releases/releases/download/v2026.12.8/UC_PACS_2026.12.8_Setup.exe",
+    "checksum": "sha256:fb213e943b430ade22b2e54d6f0866722eaedebf8f066c123d919276332d6951",
+    "release_notes": "- Moving several studies onto a new account number now updates all of them on the image server, not just the first.\n- The patient conflict window has a Save & Continue button, so your fixes are saved as you go.\n- You can change settings right inside the Clinic Setup Tour.",
     "stable": false,
     "schema": "1.0"
   },
-  "sig": "11cQeqIoi3e-x54KL5ma2HXEt4eOIHxmQKhOLGaBEI2pbctMXbUuFrImK__bzgUAG9QdUacMBbayF_Hu7JjQAg"
+  "sig": "3rUyE7No5_1nvxTS-iLprZeD4nNhgqcWdUoigoB17OMp97LZ5bWRjAPUy5R6AuFkyV8KuKA0SnIxuyyTihznBQ"
 }
