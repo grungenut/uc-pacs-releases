@@ -73,12 +73,12 @@
     }
   ],
   "beta": {
-    "version": "2026.12.10",
-    "download_url": "https://github.com/grungenut/uc-pacs-releases/releases/download/v2026.12.10/UC_PACS_2026.12.10_Setup.exe",
-    "checksum": "sha256:eace7966dfda32e91f986d005dd84e36b3b3be324836ff3347bdb8f4f6da9cb9",
-    "release_notes": "- A new install now shows your clinic's name from your license right away, instead of a few minutes after first opening.",
+    "version": "2026.12.11",
+    "download_url": "https://github.com/grungenut/uc-pacs-releases/releases/download/v2026.12.11/UC_PACS_2026.12.11_Setup.exe",
+    "checksum": "sha256:a853fde6aa08de522faa81c7ec5d058e499d4e3ccb47e8589c4a6e06ffe58dac",
+    "release_notes": "Beta release for testing. A patient's second CBCT scan taken the same day now reaches UC PACS (scans missed earlier are sent at the next Refresh). The Beta tag shows right after an update.",
     "stable": false,
     "schema": "1.0"
   },
-  "sig": "0UHZ-NBr38azANTxwGKGUJFdHzy0sXoGzhvqFU88bDN9Z_NZ6q1wl-EViMAaJmKNG_z8L6-7npmVE7qqQcg9BA"
+  "sig": "9XRFLqVzMGa_AhVpzHVKIcXIvjrD0B-OlI2ivRambB6zVxVD_j1auEKy7YXBBapJIJ7P_oj58va80pTu2jzhAQ"
 }
