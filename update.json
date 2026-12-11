@@ -73,12 +73,12 @@
     }
   ],
   "beta": {
-    "version": "2026.12.9",
-    "download_url": "https://github.com/grungenut/uc-pacs-releases/releases/download/v2026.12.9/UC_PACS_2026.12.9_Setup.exe",
-    "checksum": "sha256:c99640fff48112c761d454a1cf2ed0636b40c33926bd8752aab524938be03960",
-    "release_notes": "- The patient conflict window saves each choice the moment you click it. Undo takes it back.\n- Each column in the study list has its own Filter box, so you can search just that column.\n- The Study List title and version take less room, so the search box sits closer.",
+    "version": "2026.12.10",
+    "download_url": "https://github.com/grungenut/uc-pacs-releases/releases/download/v2026.12.10/UC_PACS_2026.12.10_Setup.exe",
+    "checksum": "sha256:eace7966dfda32e91f986d005dd84e36b3b3be324836ff3347bdb8f4f6da9cb9",
+    "release_notes": "- A new install now shows your clinic's name from your license right away, instead of a few minutes after first opening.",
     "stable": false,
     "schema": "1.0"
   },
-  "sig": "03nPx9fVM6wjrzSVDncpbDMMmoL86GKPNKLfSbj87hN-qSKJp-rb9ltt3X-T3ywuTAADYjMGu8iw3mKchy2QAA"
+  "sig": "0UHZ-NBr38azANTxwGKGUJFdHzy0sXoGzhvqFU88bDN9Z_NZ6q1wl-EViMAaJmKNG_z8L6-7npmVE7qqQcg9BA"
 }
