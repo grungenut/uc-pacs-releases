@@ -73,12 +73,12 @@
     }
   ],
   "beta": {
-    "version": "2026.12.11",
-    "download_url": "https://github.com/grungenut/uc-pacs-releases/releases/download/v2026.12.11/UC_PACS_2026.12.11_Setup.exe",
-    "checksum": "sha256:a853fde6aa08de522faa81c7ec5d058e499d4e3ccb47e8589c4a6e06ffe58dac",
-    "release_notes": "Beta release for testing. A patient's second CBCT scan taken the same day now reaches UC PACS (scans missed earlier are sent at the next Refresh). The Beta tag shows right after an update.",
+    "version": "2026.12.14",
+    "download_url": "https://github.com/grungenut/uc-pacs-releases/releases/download/v2026.12.14/UC_PACS_2026.12.14_Setup.exe",
+    "checksum": "sha256:6b036441e8ce82ceba8e5eee44ab53ecebedb0b560bd300ad9bd9fc4003ec2f6",
+    "release_notes": "- The image server now starts by itself when UC PACS opens, or when UC PACS finds it has stopped.\n- The \"X-Rays Changed\" window now shows what changed in each study: account number, name, markings, or new images.\n- Updated License Agreement and Privacy Policy. An administrator is asked to accept the new License Agreement at their next sign-in.",
     "stable": false,
     "schema": "1.0"
   },
-  "sig": "9XRFLqVzMGa_AhVpzHVKIcXIvjrD0B-OlI2ivRambB6zVxVD_j1auEKy7YXBBapJIJ7P_oj58va80pTu2jzhAQ"
+  "sig": "fGtuBkaEfNOn4rjShb8bcqXTbUQYHVM5wYb1-N3D3Kkt1s4-xh_B8_BphT3xRExwqNd7UzeItdc63qeGt5GqBA"
 }
