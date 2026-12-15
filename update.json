@@ -73,12 +73,12 @@
     }
   ],
   "beta": {
-    "version": "2026.12.14",
-    "download_url": "https://github.com/grungenut/uc-pacs-releases/releases/download/v2026.12.14/UC_PACS_2026.12.14_Setup.exe",
-    "checksum": "sha256:6b036441e8ce82ceba8e5eee44ab53ecebedb0b560bd300ad9bd9fc4003ec2f6",
-    "release_notes": "- The image server now starts by itself when UC PACS opens, or when UC PACS finds it has stopped.\n- The \"X-Rays Changed\" window now shows what changed in each study: account number, name, markings, or new images.\n- Updated License Agreement and Privacy Policy. An administrator is asked to accept the new License Agreement at their next sign-in.",
+    "version": "2026.12.14a",
+    "download_url": "https://github.com/grungenut/uc-pacs-releases/releases/download/v2026.12.14a/UC_PACS_2026.12.14a_Setup.exe",
+    "checksum": "sha256:994faafc0df3c11eeafbd92f860794a5c972e0d116353515e47e3eebb58bbb1b",
+    "release_notes": "- Opal markings are never lost: before an X-ray study is updated from Opal, UC PACS keeps a copy of its old markings.\n- The \"X-Rays Changed\" window checks markings much faster, says when markings couldn't be compared, and names what was edited in UC PACS.\n- Faster connections to the image server on the server computer.\n- Sonus Viewer: can see a patient's earlier X-rays and saved older markings once the viewer supports them; its access is limited to that patient's X-rays.",
     "stable": false,
     "schema": "1.0"
   },
-  "sig": "fGtuBkaEfNOn4rjShb8bcqXTbUQYHVM5wYb1-N3D3Kkt1s4-xh_B8_BphT3xRExwqNd7UzeItdc63qeGt5GqBA"
+  "sig": "BWD_0khS-FZsiodmHzkCmBN9gJKdH6X9tbhVVkUQdAHmwUH_Az10d7sc2tsbdeTVr0KeZkD44FcBvBdhgiSVBA"
 }
