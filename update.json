@@ -73,12 +73,12 @@
     }
   ],
   "beta": {
-    "version": "2026.12.19b",
-    "download_url": "https://github.com/grungenut/uc-pacs-releases/releases/download/v2026.12.19b/UC_PACS_2026.12.19b_Setup.exe",
-    "checksum": "sha256:32df3d940d152ba90de37f1e217ab0a7bff35e966f61ea119c731907efedb374",
+    "version": "2026.12.19c",
+    "download_url": "https://github.com/grungenut/uc-pacs-releases/releases/download/v2026.12.19c/UC_PACS_2026.12.19c_Setup.exe",
+    "checksum": "sha256:5bfd39438a3854c9c4820e0ee5a00b3eefc6525b0210e088daa2cdaa010f41f4",
     "release_notes": "- Read and unread now stay in step with Opal: mark a study read or unread in either program, and the other follows at the next sync. Opal needs to be open and logged in on the computer that runs the syncs.",
     "stable": false,
     "schema": "1.0"
   },
-  "sig": "rXhsvqMY2wCVpabUJCVHhWBfieYOu60jtzoQmmfUTRgSVVvYKsh147_oEg9hL-etQxcKC29bQN_dKunTzHztBw"
+  "sig": "-vJtRiz31P7XIPDhiMRKLFlw7UO2W_olftFMxgA6CvbCM08kSFnLOFot866sUXc1ZXQ_ehL44raXZf2siCuYBA"
 }
