@@ -73,12 +73,12 @@
     }
   ],
   "beta": {
-    "version": "2026.12.19a",
-    "download_url": "https://github.com/grungenut/uc-pacs-releases/releases/download/v2026.12.19a/UC_PACS_2026.12.19a_Setup.exe",
-    "checksum": "sha256:8b4df45e8348d5f67a8592e94ba3313e9e70da64f94cb7cd20f0c7e7d2f1ad81",
-    "release_notes": "- Open X-rays in your own Opal: Settings \u203a Servers & Viewers \u203a Viewers \u203a Find Opal. When Opal is open, changes save to Opal; when it isn't, Opal's look-only viewer opens instead.\n- New Pre/Post column (turn it on in Settings \u203a Columns) shows whether each X-ray is a pre or a post film. Your clinic's words for each are in Settings \u203a Sonus.\n- Settings \u203a Sonus \u203a Sonus Web App can connect UC PACS to the Sonus web app. It stays off unless an administrator turns it on.",
+    "version": "2026.12.19b",
+    "download_url": "https://github.com/grungenut/uc-pacs-releases/releases/download/v2026.12.19b/UC_PACS_2026.12.19b_Setup.exe",
+    "checksum": "sha256:32df3d940d152ba90de37f1e217ab0a7bff35e966f61ea119c731907efedb374",
+    "release_notes": "- Read and unread now stay in step with Opal: mark a study read or unread in either program, and the other follows at the next sync. Opal needs to be open and logged in on the computer that runs the syncs.",
     "stable": false,
     "schema": "1.0"
   },
-  "sig": "PTd8z7L4G8B_NaS-3mcTDqzP8_Yq_8NKmCx1IPU0sdYBAd2s3pKYu0HW7rNx4HrPzKQ3XEPR8PMWfenOMRehDA"
+  "sig": "rXhsvqMY2wCVpabUJCVHhWBfieYOu60jtzoQmmfUTRgSVVvYKsh147_oEg9hL-etQxcKC29bQN_dKunTzHztBw"
 }
