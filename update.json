@@ -73,12 +73,12 @@
     }
   ],
   "beta": {
-    "version": "2026.12.19c",
-    "download_url": "https://github.com/grungenut/uc-pacs-releases/releases/download/v2026.12.19c/UC_PACS_2026.12.19c_Setup.exe",
-    "checksum": "sha256:5bfd39438a3854c9c4820e0ee5a00b3eefc6525b0210e088daa2cdaa010f41f4",
-    "release_notes": "- Read and unread now stay in step with Opal: mark a study read or unread in either program, and the other follows at the next sync. Opal needs to be open and logged in on the computer that runs the syncs.",
+    "version": "2026.12.20",
+    "download_url": "https://github.com/grungenut/uc-pacs-releases/releases/download/v2026.12.20/UC_PACS_2026.12.20_Setup.exe",
+    "checksum": "sha256:9fb50195f0ea04ce24619acca3ee325845fd72fbaba0870f9a1b6692dc23a7fe",
+    "release_notes": "- \"Open films\" in the Sonus web app now opens that study in UC PACS, in your usual viewer\n- If UC PACS is closed, it opens, and the study appears once you sign in",
     "stable": false,
     "schema": "1.0"
   },
-  "sig": "-vJtRiz31P7XIPDhiMRKLFlw7UO2W_olftFMxgA6CvbCM08kSFnLOFot866sUXc1ZXQ_ehL44raXZf2siCuYBA"
+  "sig": "C2ZjSogga0PXqiKS-xoijlv7nTS308OXmvYPQxVYBzQY1tEC29DdlVopX9rq9GKkwkGMW_nlE5W0ba7CfvliAw"
 }
