@@ -73,12 +73,12 @@
     }
   ],
   "beta": {
-    "version": "2026.12.20",
-    "download_url": "https://github.com/grungenut/uc-pacs-releases/releases/download/v2026.12.20/UC_PACS_2026.12.20_Setup.exe",
-    "checksum": "sha256:9fb50195f0ea04ce24619acca3ee325845fd72fbaba0870f9a1b6692dc23a7fe",
-    "release_notes": "- \"Open films\" in the Sonus web app now opens that study in UC PACS, in your usual viewer\n- If UC PACS is closed, it opens, and the study appears once you sign in",
+    "version": "2026.12.20a",
+    "download_url": "https://github.com/grungenut/uc-pacs-releases/releases/download/v2026.12.20a/UC_PACS_2026.12.20a_Setup.exe",
+    "checksum": "sha256:afe5fe5ef7a59670fb5be427515c76daf59eeb3a653b6441c94fbcfc3ed9426f",
+    "release_notes": "- The Sonus web app can now tell when UC PACS is open on this computer, and dims its \"Open films\" links when it is not",
     "stable": false,
     "schema": "1.0"
   },
-  "sig": "C2ZjSogga0PXqiKS-xoijlv7nTS308OXmvYPQxVYBzQY1tEC29DdlVopX9rq9GKkwkGMW_nlE5W0ba7CfvliAw"
+  "sig": "424w4bVI_BZkg2PEMXK46D_J7P9xSwao87Zq-nhSx-07rfpMy8yESo3Nl9AeUqNejRwPfzHi6577PlsyqJuLCQ"
 }
