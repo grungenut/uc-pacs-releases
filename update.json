@@ -73,12 +73,12 @@
     }
   ],
   "beta": {
-    "version": "2026.12.14a",
-    "download_url": "https://github.com/grungenut/uc-pacs-releases/releases/download/v2026.12.14a/UC_PACS_2026.12.14a_Setup.exe",
-    "checksum": "sha256:994faafc0df3c11eeafbd92f860794a5c972e0d116353515e47e3eebb58bbb1b",
-    "release_notes": "- Opal markings are never lost: before an X-ray study is updated from Opal, UC PACS keeps a copy of its old markings.\n- The \"X-Rays Changed\" window checks markings much faster, says when markings couldn't be compared, and names what was edited in UC PACS.\n- Faster connections to the image server on the server computer.\n- Sonus Viewer: can see a patient's earlier X-rays and saved older markings once the viewer supports them; its access is limited to that patient's X-rays.",
+    "version": "2026.12.19a",
+    "download_url": "https://github.com/grungenut/uc-pacs-releases/releases/download/v2026.12.19a/UC_PACS_2026.12.19a_Setup.exe",
+    "checksum": "sha256:8b4df45e8348d5f67a8592e94ba3313e9e70da64f94cb7cd20f0c7e7d2f1ad81",
+    "release_notes": "- Open X-rays in your own Opal: Settings \u203a Servers & Viewers \u203a Viewers \u203a Find Opal. When Opal is open, changes save to Opal; when it isn't, Opal's look-only viewer opens instead.\n- New Pre/Post column (turn it on in Settings \u203a Columns) shows whether each X-ray is a pre or a post film. Your clinic's words for each are in Settings \u203a Sonus.\n- Settings \u203a Sonus \u203a Sonus Web App can connect UC PACS to the Sonus web app. It stays off unless an administrator turns it on.",
     "stable": false,
     "schema": "1.0"
   },
-  "sig": "BWD_0khS-FZsiodmHzkCmBN9gJKdH6X9tbhVVkUQdAHmwUH_Az10d7sc2tsbdeTVr0KeZkD44FcBvBdhgiSVBA"
+  "sig": "PTd8z7L4G8B_NaS-3mcTDqzP8_Yq_8NKmCx1IPU0sdYBAd2s3pKYu0HW7rNx4HrPzKQ3XEPR8PMWfenOMRehDA"
 }
