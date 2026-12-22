@@ -73,12 +73,12 @@
     }
   ],
   "beta": {
-    "version": "2026.12.20a",
-    "download_url": "https://github.com/grungenut/uc-pacs-releases/releases/download/v2026.12.20a/UC_PACS_2026.12.20a_Setup.exe",
-    "checksum": "sha256:afe5fe5ef7a59670fb5be427515c76daf59eeb3a653b6441c94fbcfc3ed9426f",
-    "release_notes": "- The Sonus web app can now tell when UC PACS is open on this computer, and dims its \"Open films\" links when it is not",
+    "version": "2026.12.21",
+    "download_url": "https://github.com/grungenut/uc-pacs-releases/releases/download/v2026.12.21/UC_PACS_2026.12.21_Setup.exe",
+    "checksum": "sha256:f706f2542f1d6215691d6395312327e4fd4f55eecfd7d1029c9c95032bf1892b",
+    "release_notes": "- New X-rays and scans keep coming in while anyone is signed in at a workstation, even if the server computer has signed out.\n- Change Image Server Password now works on computers where it used to give up and put the old password back.\n- The idle sign-out can now be set as long as 30 days.\n- HIPAA Compliance shows changes you haven't saved yet, marked \"not saved yet\".\n- The Viewers settings are wider and easier to read, with a tidier window for each viewer.",
     "stable": false,
     "schema": "1.0"
   },
-  "sig": "424w4bVI_BZkg2PEMXK46D_J7P9xSwao87Zq-nhSx-07rfpMy8yESo3Nl9AeUqNejRwPfzHi6577PlsyqJuLCQ"
+  "sig": "7p_GH1jnCbMRVOjlNEiuwBCWRvw0yF6i4NbQxlwZbb2UD8M0uNOUFU_caNH7_oQ6BaXSPqIxllBEmBr9axKbBg"
 }
